@@ -1,15 +1,5 @@
-gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrollToPlugin);
+gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
-
-
-// Smooth scrolling
-ScrollSmoother.create({
-    wrapper: "#smooth-wrapper",
-    content: "#smooth-content",
-    smooth: 1.2,
-    effects: true,
-    smoothTouch: 0.1
-});
 
 // Replay Timeline (Only Intro Animations)
 let masterL = gsap.timeline({ paused: true });
@@ -69,8 +59,6 @@ gsap.to(".background", {
     }
 });
 
-
-const sections = gsap.utils.toArray(".panel");
 // Replay Button
 document.querySelector(".restart").addEventListener("click", () => {
     masterL.restart();
